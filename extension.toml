@@ -1,0 +1,15 @@
+id = "fram"
+name = "Fram"
+description = "Fram support."
+version = "0.1.0"
+schema_version = 1
+authors = ["Dominik Muc", "Bogdan Rychlikowski"]
+repository = "https://github.com/fram-lang/fram-zed"
+
+[language_servers.framls]
+name = "framls"
+languages = ["Fram"]
+
+[grammars.fram]
+repository = "https://github.com/Brychlikov/tree-sitter-fram"
+rev = "09778b3022183a4ff83031830feda26311f0c9ec"
